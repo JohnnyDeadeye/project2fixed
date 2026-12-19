@@ -632,6 +632,67 @@ header {
     align-items: center;
     margin-bottom: 60px;
 }
+.main14{
+    display: flex;
+    padding-top: 130px;
+    align-items: center;
+    flex-direction: column;
+    min-height: 900px;
+}
+.conteinster{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    width: 490px;
+    border: #bcc8ff 1px solid;
+    border-radius: 20px;
+    gap: 30px;
+    background-color: rgb(250, 249, 249, 0.7);
+}
+.onion{
+    border: none;
+    border-bottom: #0732EF 1px solid;
+    background-color: rgb(250, 249, 249, 0.0);
+    height: 40px;
+    font-size: 18px;
+    padding: 10px;
+}
+.tip{
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+.agreestuff{
+    display: flex;
+    justify-content: space-between;
+}
+.clickster {
+    border: #0732EF 1px solid;
+    padding: 10px 100px;
+    border-radius: 30px;
+    color: #0732EF;
+    background-color: rgb(250, 249, 249, 0.7);
+    transition: 0.5s;
+    font-size: 17px;
+}
+.clicky{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clickster:hover {
+    color: white;
+    background-color: #0732EF;
+}
+.bestbody{
+    background-image: url("https://wallpapers.com/images/hd/white-color-background-w5cnsm83mhhhex71.jpg");
+}
+.forgotstuff{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
 @media (max-width: 1200px) {
     .main10{
         padding-left: 50px;
