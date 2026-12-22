@@ -692,7 +692,38 @@ header {
     gap: 15px;
     margin-bottom: 25px;
 }
-
+.cardsters{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+}
+.cardster{
+    border: #0732EF 1px  solid;
+    width: 400px;
+    height: auto;
+    padding: 15px;
+    transition: 1s;
+    background-color: white;
+}
+.cardster:hover{
+        transform: scale(1.1);
+    }
+.zi{
+    font-size: 17px;
+}
+.za{
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+.main17{
+    padding: 50px;
+}
+.cardster{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 20px;
+}
 @media (max-width: 1200px) {
     .main10{
         padding-left: 50px;
@@ -758,9 +789,39 @@ header {
     .popo{
         grid-column: span 1;
     }
+    .main17{
+        padding: 20px;
+    }
+    .cardsters{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .cardster{
+        width: 330px;
+    }
 }
 
 @media (max-width: 600px) {
+    .oki{
+    padding-left: 30px;
+    padding-right: 30px;
+    }
+    .conteinster{
+        width: 360px;
+    }
+    .main17{
+        padding: 20px;
+    }
+    .cardsters{
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+    .cardster{
+        width: 330px;
+        justify-content: none;
+        background-color: white;
+    }
     .main11{
     padding-left: 30px;
     padding-right: 30px;
